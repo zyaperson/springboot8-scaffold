@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: springboot8-scaffold
+  profiles:
+    active: dev
+  jackson:
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+springdoc:
+  packages-to-scan: com.example.scaffold.app.controller
